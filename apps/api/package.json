@@ -10,9 +10,9 @@
     "start": "node --env-file=../../.env dist/index.js"
   },
   "dependencies": {
-    "@better-auth/drizzle-adapter": "^1.6.25",
+    "@better-auth/drizzle-adapter": "^1.7.30",
     "@repo/db": "workspace:*",
-    "better-auth": "^1.6.25",
+    "better-auth": "^1.7.30",
     "cors": "^2.8.6",
     "express": "^5.1.0"
   },
